@@ -1,0 +1,16 @@
+id_alojamiento,alojamiento
+0,Sin Datos
+1,Hotel
+2,Appart Hotel
+3,Hostel
+4,Vivienda Propia
+5,Vivienda Arrendada
+6,Vivienda Familiares / Amigos
+7,Camping
+8,Estancia Turistica
+9,"Barco, Yate, Crucero"
+10,Tiempo Compartido
+11,Otros
+12,"Cabañas, Bungalows"
+30,Vivienda arrendada X plataforma
+31,Ninguno

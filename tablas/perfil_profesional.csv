@@ -1,0 +1,118 @@
+id_perfil,id_ocupacion,ocupacion,id_estudio,estudio
+1,0,Sin Datos,0.0,Sin Datos
+2,0,Sin Datos,3.0,Secundaria incompleta
+3,0,Sin Datos,4.0,Secundaria completa
+4,1,"Jubilado, Pensionista",1.0,Primaria incompleta
+5,1,"Jubilado, Pensionista",2.0,Primaria completa
+6,1,"Jubilado, Pensionista",3.0,Secundaria incompleta
+7,1,"Jubilado, Pensionista",4.0,Secundaria completa
+8,1,"Jubilado, Pensionista",5.0,Terciaria incompleta
+9,1,"Jubilado, Pensionista",6.0,Terciaria completa
+10,1,"Jubilado, Pensionista",7.0,Otros
+11,1,"Jubilado, Pensionista",,
+12,2,Ama de casa,2.0,Primaria completa
+13,2,Ama de casa,3.0,Secundaria incompleta
+14,2,Ama de casa,4.0,Secundaria completa
+15,2,Ama de casa,5.0,Terciaria incompleta
+16,2,Ama de casa,6.0,Terciaria completa
+17,2,Ama de casa,7.0,Otros
+18,3,Estudiante,3.0,Secundaria incompleta
+19,3,Estudiante,4.0,Secundaria completa
+20,3,Estudiante,5.0,Terciaria incompleta
+21,3,Estudiante,6.0,Terciaria completa
+22,3,Estudiante,7.0,Otros
+23,3,Estudiante,,
+24,4,Rentista,2.0,Primaria completa
+25,4,Rentista,3.0,Secundaria incompleta
+26,4,Rentista,4.0,Secundaria completa
+27,4,Rentista,5.0,Terciaria incompleta
+28,4,Rentista,7.0,Otros
+29,5,Otra situacion Inactividad,2.0,Primaria completa
+30,5,Otra situacion Inactividad,3.0,Secundaria incompleta
+31,5,Otra situacion Inactividad,4.0,Secundaria completa
+32,8,Desocupado,2.0,Primaria completa
+33,8,Desocupado,3.0,Secundaria incompleta
+34,8,Desocupado,4.0,Secundaria completa
+35,8,Desocupado,5.0,Terciaria incompleta
+36,8,Desocupado,6.0,Terciaria completa
+37,8,Desocupado,,
+38,9,Desconocido / Sin Datos,2.0,Primaria completa
+39,9,Desconocido / Sin Datos,3.0,Secundaria incompleta
+40,9,Desconocido / Sin Datos,4.0,Secundaria completa
+41,9,Desconocido / Sin Datos,5.0,Terciaria incompleta
+42,9,Desconocido / Sin Datos,7.0,Otros
+43,11,"Patron, Com, Ind, Prod Agrop",1.0,Primaria incompleta
+44,11,"Patron, Com, Ind, Prod Agrop",2.0,Primaria completa
+45,11,"Patron, Com, Ind, Prod Agrop",3.0,Secundaria incompleta
+46,11,"Patron, Com, Ind, Prod Agrop",4.0,Secundaria completa
+47,11,"Patron, Com, Ind, Prod Agrop",5.0,Terciaria incompleta
+48,11,"Patron, Com, Ind, Prod Agrop",6.0,Terciaria completa
+49,11,"Patron, Com, Ind, Prod Agrop",7.0,Otros
+50,11,"Patron, Com, Ind, Prod Agrop",,
+51,12,"Director, gerente",3.0,Secundaria incompleta
+52,12,"Director, gerente",4.0,Secundaria completa
+53,12,"Director, gerente",5.0,Terciaria incompleta
+54,12,"Director, gerente",6.0,Terciaria completa
+55,12,"Director, gerente",7.0,Otros
+56,13,"Prof, Tecnico, Docente, Artista",3.0,Secundaria incompleta
+57,13,"Prof, Tecnico, Docente, Artista",4.0,Secundaria completa
+58,13,"Prof, Tecnico, Docente, Artista",5.0,Terciaria incompleta
+59,13,"Prof, Tecnico, Docente, Artista",6.0,Terciaria completa
+60,13,"Prof, Tecnico, Docente, Artista",7.0,Otros
+61,14,"Jefe, Capataz, Encargado",3.0,Secundaria incompleta
+62,14,"Jefe, Capataz, Encargado",4.0,Secundaria completa
+63,14,"Jefe, Capataz, Encargado",5.0,Terciaria incompleta
+64,14,"Jefe, Capataz, Encargado",6.0,Terciaria completa
+65,14,"Jefe, Capataz, Encargado",7.0,Otros
+66,15,"Obrero esp, Conductor, Artesano",2.0,Primaria completa
+67,15,"Obrero esp, Conductor, Artesano",3.0,Secundaria incompleta
+68,15,"Obrero esp, Conductor, Artesano",4.0,Secundaria completa
+69,15,"Obrero esp, Conductor, Artesano",5.0,Terciaria incompleta
+70,15,"Obrero esp, Conductor, Artesano",6.0,Terciaria completa
+71,15,"Obrero esp, Conductor, Artesano",7.0,Otros
+72,16,"Empl. Adm, Cajero, Vendedor",2.0,Primaria completa
+73,16,"Empl. Adm, Cajero, Vendedor",3.0,Secundaria incompleta
+74,16,"Empl. Adm, Cajero, Vendedor",4.0,Secundaria completa
+75,16,"Empl. Adm, Cajero, Vendedor",5.0,Terciaria incompleta
+76,16,"Empl. Adm, Cajero, Vendedor",6.0,Terciaria completa
+77,16,"Empl. Adm, Cajero, Vendedor",7.0,Otros
+78,17,"Mozo, Portero, Serv Dom, Otros Serv",2.0,Primaria completa
+79,17,"Mozo, Portero, Serv Dom, Otros Serv",3.0,Secundaria incompleta
+80,17,"Mozo, Portero, Serv Dom, Otros Serv",4.0,Secundaria completa
+81,17,"Mozo, Portero, Serv Dom, Otros Serv",5.0,Terciaria incompleta
+82,17,"Mozo, Portero, Serv Dom, Otros Serv",6.0,Terciaria completa
+83,17,"Mozo, Portero, Serv Dom, Otros Serv",7.0,Otros
+84,18,"Trabajador Agro, Pesca",2.0,Primaria completa
+85,18,"Trabajador Agro, Pesca",3.0,Secundaria incompleta
+86,18,"Trabajador Agro, Pesca",4.0,Secundaria completa
+87,18,"Trabajador Agro, Pesca",7.0,Otros
+88,19,Trabajador sin especializacion,2.0,Primaria completa
+89,19,Trabajador sin especializacion,3.0,Secundaria incompleta
+90,19,Trabajador sin especializacion,4.0,Secundaria completa
+91,20,"Deportista, Entrenador, Juez Dep",3.0,Secundaria incompleta
+92,20,"Deportista, Entrenador, Juez Dep",4.0,Secundaria completa
+93,20,"Deportista, Entrenador, Juez Dep",5.0,Terciaria incompleta
+94,20,"Deportista, Entrenador, Juez Dep",6.0,Terciaria completa
+95,20,"Deportista, Entrenador, Juez Dep",7.0,Otros
+96,20,"Deportista, Entrenador, Juez Dep",,
+97,21,"Militar, policia, Aduanero, Insp, bombero, Marinero",3.0,Secundaria incompleta
+98,21,"Militar, policia, Aduanero, Insp, bombero, Marinero",4.0,Secundaria completa
+99,21,"Militar, policia, Aduanero, Insp, bombero, Marinero",5.0,Terciaria incompleta
+100,21,"Militar, policia, Aduanero, Insp, bombero, Marinero",6.0,Terciaria completa
+101,21,"Militar, policia, Aduanero, Insp, bombero, Marinero",7.0,Otros
+102,22,Religioso,4.0,Secundaria completa
+103,22,Religioso,5.0,Terciaria incompleta
+104,22,Religioso,6.0,Terciaria completa
+105,22,Religioso,7.0,Otros
+106,22,Religioso,,
+107,24,Trabajador Independiente,,
+108,25,Trabajador dependiente,,
+109,26,Profesional independiente,,
+110,27,Profesional dependiente,,
+111,99,Otros,2.0,Primaria completa
+112,99,Otros,3.0,Secundaria incompleta
+113,99,Otros,4.0,Secundaria completa
+114,99,Otros,5.0,Terciaria incompleta
+115,99,Otros,6.0,Terciaria completa
+116,99,Otros,7.0,Otros
+117,99,Otros,,
